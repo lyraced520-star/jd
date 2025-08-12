@@ -1,0 +1,3 @@
+2024-12-16 11:22:14,990 - chat.logger - INFO - ################### Chat Service Started ####################
+2024-12-16 11:22:19,199 - chat.logger - INFO - Received request_id=caf26c64-dabc-41d6-b1e2-5ce48699601f, request_type=voice, dialog_list=停止找物
+2024-12-16 11:22:19,200 - chat.logger - INFO - function_call ret:{'id': 'caf26c64-dabc-41d6-b1e2-5ce48699601f', 'choices': None}

@@ -1,0 +1,272 @@
+<html dir="ltr" lang="en" class='chrome mac pc standard'>
+<head>
+
+<title>Self Service</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" href="/cs/csprd/cache/EOPP_SCSTYLEDEF_3.css" type="text/css">
+<script language='JavaScript'>
+var totalTimeoutMilliseconds = 1200000; var warningTimeoutMilliseconds = 1080000; var timeOutURL = 'https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/?cmd=expire';var timeoutWarningPageURL = 'https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_TIMEOUT.PT_TIMEOUTWARNING.FieldFormula.IScript_TIMEOUTWARNING';var sRCRequestURL = 'https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTRC.ISCRIPT1.FieldFormula.IScript_RC_REQUEST';</script> 
+
+<script type="text/javascript" language="JavaScript" src="/cs/csprd/cache/PT_SAVEWARNINGSCRIPT_MIN_8.js"></script>
+<script type="text/javascript" language="JavaScript" src="/cs/csprd/cache/PT_ISCROSSDOMAIN_MIN_8.js"></script>
+<script type="text/javascript" language="JavaScript" src="/cs/csprd/cache/PT_NAV_INFRAME_SCRIPT_MIN_8.js"></script>
+<script type="text/javascript" language="JavaScript" src="/cs/csprd/cache/PT_COMMON_MIN_8.js"></script> 
+<script type="text/javascript" language="JavaScript" src="/cs/csprd/cache/PORTAL_REFRESHPAGE_MIN_8.js"></script> 
+<script type="text/javascript" language="JavaScript">
+if (!nonHPrefreshOnExpired()) setupTimeout2();var AccessibilityMode="N";var strCurrUrl="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?pt_fname=CO_EMPLOYEE_SELF_SERVICE";ptEvent.add(window, "scroll", positionWAIT_empty);function initNavSync() {
+try {
+ if (typeof top.pthNav !== "undefined") {
+ var t = ptUtil.id("ptppscappnavtbl"); if (!t) { return; }
+ ptEvent.add(t,"click",top.pthNav.syncBCtoNavColl); ptEvent.add(t,"keydown",top.pthNav.syncBCtoNavColl); }
+} catch (e) {}
+}
+</script>
+
+</head>
+<body class="PSPAGE" onload='{var obj=document.anchors[0]; if (obj) {try {obj.focus();obj.setActive();} catch (e) {}}initNavSync();}' onbeforeunload='ptLoadingStatus_empty(1);'>
+
+
+<div id="WAIT_empty" class="ptWaitEmpty" style="display:none;position:absolute;">
+ <img id="processing" align="left" alt="Processing... please wait" src="/cs/csprd/cache/PT_PROCESSING_1.gif"/>
+</div>
+
+<table id="ptppscappnavtbl" width="100%" border="0" cellspacing="0" cellpadding="1" summary="" role="presentation">
+ <tr>
+ <td class="EOPP_SCPAGEBORDER">
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td>
+ <table width="100%" border="0" cellspacing="0" cellpadding="2" summary="" role="presentation">
+ <tr>
+ <td class="EOPP_SCBREADCRUMBSECTION" width="1">
+ </td>
+ <td class="EOPP_SCBREADCRUMBSECTION" width="100%">
+ <table cellspacing="0" cellpadding="0" summary="" role="presentation"> 
+ <tr>
+ <td class="EOPP_SCBREADCRUMBSECTION"><a href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=PT_PTPP_PORTAL_ROOT&amp;pt_fname=PT_PTPP_PORTAL_ROOT&amp;PortalCacheContent=true&amp;PSCache-Control=role&#037;2cmax-age&#037;3d60" class="EOPP_SCBREADCRUMBSECTION" title="Main Menu">Main Menu</a>&nbsp>&nbsp</td>
+ </tr>
+ </table>
+</td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+ <tr>
+ <td class="EOPP_SCPAGETITLESECTION">
+ <table width="100%" border="0" cellpadding="0" cellspacing="0" summary="" role="presentation">
+ <tr>
+ <td align="left">
+ <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td width="2">&nbsp;</td>
+ <td class="EOPP_SCPAGETITLESECTION">
+ <img src="/cs/csprd/cache/CUSZ_IMAGE038_12069.png" border="0" alt="Navigate to your self service information and activities.">
+ </td>
+ <td width="3">&nbsp;</td>
+ <td class="EOPP_SCPAGETITLESECTION" align="left">
+ <h1 class="EOPP_SCPAGETITLESECTION">Self Service</h1>
+ </td>
+ </tr>
+ </table>
+ </td>
+ <td class="EOPP_SCCHILDCONTENTLINK" align="right">
+ 
+ </td>
+ <td>
+ &nbsp; </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+ <!-- To space the individual sections out more, increase the 'cellspacing' value in the table element below. -->
+ <tr>
+ <td width="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td class="EOPP_SCPAGEDESCRSECTION" width="3">
+ &nbsp; </td>
+ <td class="EOPP_SCPAGEDESCRSECTION" width="99%">
+ Navigate to your self service information and activities.
+ </td>
+ </tr>
+ <tr>
+ <td colspan="2">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr><td valign="top" width="33%" height="100%" class="EOPP_SCSECTIONFOLDER"><table width="100%" height="100%" border="0" cellspacing="0" cellpadding="3" summary="" role="presentation">
+ <tr>
+ <td valign="top" height="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="1" summary="" role="presentation">
+ <tr>
+ <td valign="top">
+ <a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SSS_STUDENT_CENTER.GBL?PORTALPARAM_PTCNAV=HC_SSS_STUDENT_CENTER&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HC_SSS_STUDENT_CENTER&IsFolder=false" class="EOPP_SCSECTIONLEFT" title="Use the personal center to manage school related activities." target="_parent" ><img src="/cs/csprd/cache/CUSZ_IMAGE027_12069.png" border="0" alt="Use the personal center to manage school related activities."></a>
+ </td>
+ <td width="100%">
+ <a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SSS_STUDENT_CENTER.GBL?PORTALPARAM_PTCNAV=HC_SSS_STUDENT_CENTER&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HC_SSS_STUDENT_CENTER&IsFolder=false" class="EOPP_SCSECTIONCONTENTLINK" title="Use the personal center to manage school related activities." target="_parent" >Personal Center</a>
+ <span class="EOPP_SCADDITIONALTEXT"><br>Use the personal center to manage school related activities.<br></span><br />
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table></td><td valign="top" width="33%" height="100%" class="EOPP_SCSECTIONFOLDER"><table height="100%" width="100%" border="0" cellspacing="0" cellpadding="3" summary="" role="presentation">
+ <tr>
+ <td valign="top" height="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td valign="top" rowspan="2">
+ <a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_SS_CATALOG&pt_fname=HCCC_SS_CATALOG&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_SS_CATALOG&IsFolder=true" class="EOPP_SCSECTIONLEFT" title="Find classes that match your selection criteria, or browse the course catalog by subject." ><img src="/cs/csprd/cache/CUSZ_IMAGE019_12069.png" border="0" alt="Find classes that match your selection criteria, or browse the course catalog by subject."></a>
+ </td>
+ <td width="1%" rowspan="2"></td>
+ <td width="100%" valign="top">
+ <h2 class="EOPP_SCSECTIONFOLDERLINK" style="display:inline;"><a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_SS_CATALOG&pt_fname=HCCC_SS_CATALOG&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_SS_CATALOG&IsFolder=true" class="EOPP_SCSECTIONFOLDERLINK" title="Find classes that match your selection criteria, or browse the course catalog by subject." nowrap>Class Search / Browse Catalog</a></h2>
+ <span class="EOPP_SCADDITIONALTEXT"><br>Find classes that match your selection criteria, or browse the course catalog by subject.<br></span>
+ </td>
+ </tr>
+ <tr>
+ <td valign="top">
+ <ul style="padding:0px; margin:0px; line-height:1; list-style-type:none; white-space:nowrap;">
+<li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.CLASS_SEARCH.GBL?PORTALPARAM_PTCNAV=HC_CLASS_SEARCH&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_SS_CATALOG.HC_CLASS_SEARCH&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="Use search criteria to find a class catalog." target="_parent" >Class Search</a></li>
+</ul>
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table></td><td valign="top" width="33%" height="100%" class="EOPP_SCSECTIONFOLDER"><table height="100%" width="100%" border="0" cellspacing="0" cellpadding="3" summary="" role="presentation">
+ <tr>
+ <td valign="top" height="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td valign="top" rowspan="2">
+ <a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_ACAD_PLANNING&pt_fname=HCCC_ACAD_PLANNING&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACAD_PLANNING&IsFolder=true" class="EOPP_SCSECTIONLEFT" title="Build your academic planner" ><img src="/cs/csprd/cache/CUSZ_IMAGE007_12069.png" border="0" alt="Build your academic planner"></a>
+ </td>
+ <td width="1%" rowspan="2"></td>
+ <td width="100%" valign="top">
+ <h2 class="EOPP_SCSECTIONFOLDERLINK" style="display:inline;"><a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_ACAD_PLANNING&pt_fname=HCCC_ACAD_PLANNING&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACAD_PLANNING&IsFolder=true" class="EOPP_SCSECTIONFOLDERLINK" title="Build your academic planner" nowrap>Academic Planning</a></h2>
+ <span class="EOPP_SCADDITIONALTEXT"><br>Build your academic planner<br></span>
+ </td>
+ </tr>
+ <tr>
+ <td valign="top">
+ <ul style="padding:0px; margin:0px; line-height:1; list-style-type:none; white-space:nowrap;">
+<li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES_2.SSR_SSENRL_CART.GBL?PORTALPARAM_PTCNAV=HC_SSR_SSENRL_CART_GBL2&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACAD_PLANNING.HC_SSR_SSENRL_CART_GBL2&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="Maintain your shopping cart." target="_parent" >Enrollment Shopping Cart</a></li><li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES_2.SSS_MY_CRSEHIST.GBL?PORTALPARAM_PTCNAV=HC_SSS_MY_CRSEHIST_GBL2&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACAD_PLANNING.HC_SSS_MY_CRSEHIST_GBL2&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View my acadmic history" target="_parent" >My Course History</a></li>
+</ul>
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table></td></tr><tr><td valign="top" width="33%" height="100%" class="EOPP_SCSECTIONFOLDER"><table height="100%" width="100%" border="0" cellspacing="0" cellpadding="3" summary="" role="presentation">
+ <tr>
+ <td valign="top" height="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td valign="top" rowspan="2">
+ <a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_ENROLLMENT&pt_fname=HCCC_ENROLLMENT&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ENROLLMENT&IsFolder=true" class="EOPP_SCSECTIONLEFT" title="View appointments, plan and enroll in classes, view student and exam schedules." ><img src="/cs/csprd/cache/CUSZ_IMAGE002_12069.png" border="0" alt="View appointments, plan and enroll in classes, view student and exam schedules."></a>
+ </td>
+ <td width="1%" rowspan="2"></td>
+ <td width="100%" valign="top">
+ <h2 class="EOPP_SCSECTIONFOLDERLINK" style="display:inline;"><a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_ENROLLMENT&pt_fname=HCCC_ENROLLMENT&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ENROLLMENT&IsFolder=true" class="EOPP_SCSECTIONFOLDERLINK" title="View appointments, plan and enroll in classes, view student and exam schedules." nowrap>Enrollment</a></h2>
+ <span class="EOPP_SCADDITIONALTEXT"><br>View appointments, plan and enroll in classes, view student and exam schedules.<br></span>
+ </td>
+ </tr>
+ <tr>
+ <td valign="top">
+ <ul style="padding:0px; margin:0px; line-height:1; list-style-type:none; white-space:nowrap;">
+<li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SS_LAM_STD_GR_LST.GBL?PORTALPARAM_PTCNAV=HC_SS_LAM_STD_GR_LST_GBL1&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ENROLLMENT.HC_SS_LAM_STD_GR_LST_GBL1&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View your assignments for a specified class." target="_parent" >View My Assignments</a></li><li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SSR_SSENRL_APPT.GBL?PORTALPARAM_PTCNAV=HC_SSR_SSENRL_APPT&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ENROLLMENT.HC_SSR_SSENRL_APPT&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View your enrollment appointments." target="_parent" >Enrollment Dates</a></li><li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SSR_SSENRL_LIST.GBL?PORTALPARAM_PTCNAV=HC_SSR_SSENRL_LIST&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ENROLLMENT.HC_SSR_SSENRL_LIST&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View your class schedule for a specified term." target="_parent" >My Class Schedule</a></li><li style="padding-left:15px;"><a href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_ENROLLMENT&pt_fname=HCCC_ENROLLMENT&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ENROLLMENT&IsFolder=true" class="EOPP_SCMORELINK" title="Access all the links for this folder." >8 More...</a></li>
+</ul>
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table></td><td valign="top" width="33%" height="100%" class="EOPP_SCSECTIONFOLDER"><table height="100%" width="100%" border="0" cellspacing="0" cellpadding="3" summary="" role="presentation">
+ <tr>
+ <td valign="top" height="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td valign="top" rowspan="2">
+ <a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_PERS_PORTFOLIO&pt_fname=HCCC_PERS_PORTFOLIO&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_PERS_PORTFOLIO&IsFolder=true" class="EOPP_SCSECTIONLEFT" title="Maintain your personal information and review holds and to dos pending to your record." ><img src="/cs/csprd/cache/CUSZ_IMAGE018_12069.png" border="0" alt="Maintain your personal information and review holds and to dos pending to your record."></a>
+ </td>
+ <td width="1%" rowspan="2"></td>
+ <td width="100%" valign="top">
+ <h2 class="EOPP_SCSECTIONFOLDERLINK" style="display:inline;"><a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_PERS_PORTFOLIO&pt_fname=HCCC_PERS_PORTFOLIO&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_PERS_PORTFOLIO&IsFolder=true" class="EOPP_SCSECTIONFOLDERLINK" title="Maintain your personal information and review holds and to dos pending to your record." nowrap>Campus Personal Information</a></h2>
+ <span class="EOPP_SCADDITIONALTEXT"><br>Maintain your personal information and review holds and to dos pending to your record.<br></span>
+ </td>
+ </tr>
+ <tr>
+ <td valign="top">
+ <ul style="padding:0px; margin:0px; line-height:1; list-style-type:none; white-space:nowrap;">
+<li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/CC_PORTFOLIO.SSS_PRSNLDATA_SUMM.GBL?PORTALPARAM_PTCNAV=HC_SSS_PRSNLDATA_SUMM&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_PERS_PORTFOLIO.HC_SSS_PRSNLDATA_SUMM&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View/Update Personal Data Summary" target="_parent" >Personal Data Summary</a></li><li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/CC_PORTFOLIO.SS_CC_ADDRESSES.GBL?PORTALPARAM_PTCNAV=HC_SS_CC_ADDRESSES_GBL&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_PERS_PORTFOLIO.HC_SS_CC_ADDRESSES_GBL&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View and update your addresses." target="_parent" >Addresses</a></li><li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/CC_PORTFOLIO.SS_CC_NAMES.GBL?PORTALPARAM_PTCNAV=HC_SS_CC_NAMES_GBL&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_PERS_PORTFOLIO.HC_SS_CC_NAMES_GBL&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View and update your names." target="_parent" >Names</a></li><li style="padding-left:15px;"><a href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_PERS_PORTFOLIO&pt_fname=HCCC_PERS_PORTFOLIO&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_PERS_PORTFOLIO&IsFolder=true" class="EOPP_SCMORELINK" title="Access all the links for this folder." >13 More...</a></li>
+</ul>
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table></td><td valign="top" width="33%" height="100%" class="EOPP_SCSECTIONFOLDER"><table height="100%" width="100%" border="0" cellspacing="0" cellpadding="3" summary="" role="presentation">
+ <tr>
+ <td valign="top" height="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td valign="top" rowspan="2">
+ <a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_ACADEMIC_RECORDS&pt_fname=HCCC_ACADEMIC_RECORDS&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACADEMIC_RECORDS&IsFolder=true" class="EOPP_SCSECTIONLEFT" title="View grades and advisors and request transcripts and verification reports." ><img src="/cs/csprd/cache/CUSZ_IMAGE037_12069.png" border="0" alt="View grades and advisors and request transcripts and verification reports."></a>
+ </td>
+ <td width="1%" rowspan="2"></td>
+ <td width="100%" valign="top">
+ <h2 class="EOPP_SCSECTIONFOLDERLINK" style="display:inline;"><a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_ACADEMIC_RECORDS&pt_fname=HCCC_ACADEMIC_RECORDS&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACADEMIC_RECORDS&IsFolder=true" class="EOPP_SCSECTIONFOLDERLINK" title="View grades and advisors and request transcripts and verification reports." nowrap>Academic Records</a></h2>
+ <span class="EOPP_SCADDITIONALTEXT"><br>View grades and advisors and request transcripts and verification reports.<br></span>
+ </td>
+ </tr>
+ <tr>
+ <td valign="top">
+ <ul style="padding:0px; margin:0px; line-height:1; list-style-type:none; white-space:nowrap;">
+<li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SSS_TSRQST_UNOFF.GBL?PORTALPARAM_PTCNAV=HC_SSS_TSRQST_UNOFF_GBL&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACADEMIC_RECORDS.HC_SSS_TSRQST_UNOFF_GBL&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View an unofficial copy of your academic transcript." target="_parent" >View Unofficial Transcript</a></li><li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SSS_MY_CRSEHIST.GBL?PORTALPARAM_PTCNAV=HC_SSS_MY_CRSEHIST_GBL&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACADEMIC_RECORDS.HC_SSS_MY_CRSEHIST_GBL&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View a list of courses you have completed" target="_parent" >My Course History</a></li><li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SSR_SSADVR.GBL?PORTALPARAM_PTCNAV=HC_SSR_SSADVR_GBL&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_ACADEMIC_RECORDS.HC_SSR_SSADVR_GBL&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View a listing of all your advisors. Communicate with an advisor using email notification." target="_parent" >My Advisors</a></li>
+</ul>
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table></td></tr><tr><td valign="top" width="33%" height="100%" class="EOPP_SCSECTIONFOLDER"><table height="100%" width="100%" border="0" cellspacing="0" cellpadding="3" summary="" role="presentation">
+ <tr>
+ <td valign="top" height="100%">
+ <table width="100%" border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+ <tr>
+ <td valign="top" rowspan="2">
+ <a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_DEGPROG_GRAD&pt_fname=HCCC_DEGPROG_GRAD&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_DEGPROG_GRAD&IsFolder=true" class="EOPP_SCSECTIONLEFT" title="View your degree progress report and apply for graduation." ><img src="/cs/csprd/cache/CUSZ_IMAGE013_12069.png" border="0" alt="View your degree progress report and apply for graduation."></a>
+ </td>
+ <td width="1%" rowspan="2"></td>
+ <td width="100%" valign="top">
+ <h2 class="EOPP_SCSECTIONFOLDERLINK" style="display:inline;"><a name="default" href="https://sis.cuhk.edu.cn/psc/csprd/EMPLOYEE/HRMS/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP?scname=CO_EMPLOYEE_SELF_SERVICE&secondary=true&fname=HCCC_DEGPROG_GRAD&pt_fname=HCCC_DEGPROG_GRAD&PortalCacheContent=true&PSCache-Control=role%2cmax-age%3d60&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_DEGPROG_GRAD&IsFolder=true" class="EOPP_SCSECTIONFOLDERLINK" title="View your degree progress report and apply for graduation." nowrap>Degree Progress/Graduation</a></h2>
+ <span class="EOPP_SCADDITIONALTEXT"><br>View your degree progress report and apply for graduation.<br></span>
+ </td>
+ </tr>
+ <tr>
+ <td valign="top">
+ <ul style="padding:0px; margin:0px; line-height:1; list-style-type:none; white-space:nowrap;">
+<li style="background:url(/cs/csprd/cache/PTPP_FN_SMALL_CONTENT_ICN_1.gif) no-repeat left bottom; padding-left:15px;"><a name="default" href="https://sis.cuhk.edu.cn/psp/csprd/EMPLOYEE/HRMS/c/SA_LEARNER_SERVICES.SAA_SS_DPR_ADB.GBL?PORTALPARAM_PTCNAV=HC_SAA_SS_DPR_ADB_GBL&EOPP.SCNode=HRMS&EOPP.SCPortal=EMPLOYEE&EOPP.SCName=CO_EMPLOYEE_SELF_SERVICE&EOPP.SCLabel=Self%20Service&EOPP.SCPTfname=CO_EMPLOYEE_SELF_SERVICE&FolderPath=PORTAL_ROOT_OBJECT.CO_EMPLOYEE_SELF_SERVICE.HCCC_DEGPROG_GRAD.HC_SAA_SS_DPR_ADB_GBL&IsFolder=false" class="EOPP_SCCHILDCONTENTLINK" title="View your academic requirements" target="_parent" >My Academic Requirements</a></li>
+</ul>
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table></td><td class="EOPP_SCSECTIONCONTENT" width="33%">&nbsp;</td><td class="EOPP_SCSECTIONCONTENT" width="33%">&nbsp;</td></tr>
+ </table>
+ </td>
+ </tr>
+ </table>
+ </td>
+ </tr>
+</table>
+
+ </td>
+ </tr>
+</table>
+
+
+
+</body>
+</html>

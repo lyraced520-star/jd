@@ -1,0 +1,202 @@
+{
+    "MUSIC_HOTBOARD_PLAY": {
+        "accuracy": 0.8529411764705882,
+        "f1": 0.9206349206349206
+    },
+    "UNCLEAR_MIND": {
+        "accuracy": 0.9166666666666666,
+        "f1": 0.9565217391304348
+    },
+    "CREATE_DETECTION_PLAN": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "ASK_MEDICATION": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "OPEN_SLEEP_RECORD": {
+        "accuracy": 0.9620253164556962,
+        "f1": 0.9806451612903225
+    },
+    "MUSIC_NEWBOARD_PLAY": {
+        "accuracy": 0.9142857142857143,
+        "f1": 0.9552238805970148
+    },
+    "VIDEO_PLAY": {
+        "accuracy": 0.8695652173913043,
+        "f1": 0.9302325581395349
+    },
+    "USER_REST": {
+        "accuracy": 0.9666666666666667,
+        "f1": 0.9830508474576273
+    },
+    "VERBAL_SPEED_CHANGE": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "healthy_report": {
+        "accuracy": 0.0,
+        "f1": 0.0
+    },
+    "HOME_COMMAND_DEFAULT": {
+        "accuracy": 0.8764044943820225,
+        "f1": 0.9341317365269463
+    },
+    "MUSIC_FAVORITE_PLAY": {
+        "accuracy": 0.5428571428571428,
+        "f1": 0.7037037037037037
+    },
+    "health_chat": {
+        "accuracy": 0.0,
+        "f1": 0.0
+    },
+    "UNCLEAR_VOICE": {
+        "accuracy": 0.9833333333333333,
+        "f1": 0.9915966386554622
+    },
+    "CALL_VIDEO_PHONE": {
+        "accuracy": 0.9448275862068966,
+        "f1": 0.9716312056737588
+    },
+    "PLANNING_BEDTIME_FITNESS_PLAN": {
+        "accuracy": 0.8666666666666667,
+        "f1": 0.9285714285714286
+    },
+    "MOVE_CALL": {
+        "accuracy": 0.9772727272727273,
+        "f1": 0.9885057471264368
+    },
+    "ABNORMAL_HEALTH_DATA": {
+        "accuracy": 0.9696969696969697,
+        "f1": 0.9846153846153846
+    },
+    "REMIND_MEDICNE": {
+        "accuracy": 0.8,
+        "f1": 0.888888888888889
+    },
+    "KILL_CURRENT_TASK": {
+        "accuracy": 0.9333333333333333,
+        "f1": 0.9655172413793104
+    },
+    "health_detect": {
+        "accuracy": 0.0,
+        "f1": 0.0
+    },
+    "EMERGENCY_SITUATION": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "UNSKIP_OPED": {
+        "accuracy": 0.0,
+        "f1": 0.0
+    },
+    "MOVE_REMOTE_CONTROL": {
+        "accuracy": 0.9649122807017544,
+        "f1": 0.9821428571428571
+    },
+    "CLOSE_BREATH_INTERVENTION": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "MOVE_GUARD_POINT": {
+        "accuracy": 0.95,
+        "f1": 0.9743589743589743
+    },
+    "EX_DEVICE_DETECTION": {
+        "accuracy": 0.98,
+        "f1": 0.98989898989899
+    },
+    "MOVE_TO_POINT": {
+        "accuracy": 0.9,
+        "f1": 0.9473684210526315
+    },
+    "DETAILED_SLEEP_REPORT": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "DELETE_MEDICINE_PLAN": {
+        "accuracy": 0.98,
+        "f1": 0.98989898989899
+    },
+    "MOVE_INSPECTION": {
+        "accuracy": 0.9523809523809523,
+        "f1": 0.975609756097561
+    },
+    "BEDTIME_FITNESS_PLAN": {
+        "accuracy": 0.9833333333333333,
+        "f1": 0.9915966386554622
+    },
+    "MOVE_ADJUST_FOLLOW": {
+        "accuracy": 0.9069767441860465,
+        "f1": 0.9512195121951219
+    },
+    "CALL_BUTLER": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "ITEM_START_SEARCHING": {
+        "accuracy": 0.9830508474576272,
+        "f1": 0.9914529914529916
+    },
+    "chat": {
+        "accuracy": 0.9811320754716981,
+        "f1": 0.9904761904761904
+    },
+    "APP_CONTROL": {
+        "accuracy": 0.9326923076923077,
+        "f1": 0.9651741293532339
+    },
+    "get_weather": {
+        "accuracy": 0.9831932773109243,
+        "f1": 0.9915254237288136
+    },
+    "MOVE_STOP_FOLLOW": {
+        "accuracy": 0.9,
+        "f1": 0.9473684210526315
+    },
+    "CALL_STOP_PHONE": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "MIN_HEALTH_DATA": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "TAKE_CARE": {
+        "accuracy": 0.9322033898305084,
+        "f1": 0.9649122807017544
+    },
+    "EMERGENCY_REPORT": {
+        "accuracy": 0.3888888888888889,
+        "f1": 0.56
+    },
+    "VOLUME_CONTROL": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "ADD_PROFILE": {
+        "accuracy": 1.0,
+        "f1": 1.0
+    },
+    "NEWS_PLAY": {
+        "accuracy": 0.9090909090909091,
+        "f1": 0.9523809523809523
+    },
+    "HEALTH_DETECTION_DEFAULT": {
+        "accuracy": 0.7755102040816326,
+        "f1": 0.8735632183908046
+    },
+    "MAX_HEALTH_DATA": {
+        "accuracy": 0.9487179487179487,
+        "f1": 0.9736842105263158
+    },
+    "DELAY_TASK": {
+        "accuracy": 0.8412698412698413,
+        "f1": 0.9137931034482759
+    },
+    "MUSIC_GENERAL_PLAY": {
+        "accuracy": 0.6,
+        "f1": 0.75
+    }
+}

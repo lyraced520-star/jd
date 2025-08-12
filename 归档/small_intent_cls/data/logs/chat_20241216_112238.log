@@ -1,0 +1,12 @@
+2024-12-16 11:22:38,047 - chat.logger - INFO - ################### Chat Service Started ####################
+2024-12-16 11:22:40,560 - chat.logger - INFO - Received request_id=caf26c64-dabc-41d6-b1e2-5ce48699601f, request_type=voice, dialog_list=停止找物
+2024-12-16 11:22:42,354 - chat.logger - INFO - function_call ret:{'id': 'caf26c64-dabc-41d6-b1e2-5ce48699601f', 'choices': None}
+2024-12-16 11:23:00,262 - chat.logger - INFO - Received request_id=caf26c64-dabc-41d6-b1e2-5ce48699601f, request_type=voice, dialog_list=停止找物
+2024-12-16 11:23:02,752 - chat.logger - INFO - function_call ret:{'id': 'caf26c64-dabc-41d6-b1e2-5ce48699601f', 'choices': None}
+2024-12-16 11:23:06,017 - chat.logger - INFO - Received request_id=caf26c64-dabc-41d6-b1e2-5ce48699601f, request_type=voice, dialog_list=停止找物
+2024-12-16 11:23:06,017 - chat.logger - INFO - function_call ret:{'id': 'caf26c64-dabc-41d6-b1e2-5ce48699601f', 'choices': None}
+2024-12-16 11:23:07,449 - chat.logger - INFO - Received request_id=caf26c64-dabc-41d6-b1e2-5ce48699601f, request_type=voice, dialog_list=停止找物
+2024-12-16 11:23:07,449 - chat.logger - INFO - function_call ret:{'id': 'caf26c64-dabc-41d6-b1e2-5ce48699601f', 'choices': None}
+2024-12-16 11:23:31,426 - chat.logger - INFO - Received request_id=caf26c64-dabc-41d6-b1e2-5ce48699601f, request_type=voice, dialog_list=停止找物
+2024-12-16 11:23:31,426 - chat.logger - INFO - function_call ret:{'id': 'caf26c64-dabc-41d6-b1e2-5ce48699601f', 'choices': None}
+2024-12-16 11:23:49,975 - chat.logger - INFO - Received request_id=caf26c64-dabc-41d6-b1e2-5ce48699601f, request_type=voice, dialog_list=停止找物

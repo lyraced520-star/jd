@@ -1,0 +1,8 @@
+#### ENV ####
+base_port: 33556
+service_url: "http://116.198.47.236:17961/stream_chat"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  filedir: "data/logs"
